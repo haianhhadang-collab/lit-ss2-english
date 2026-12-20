@@ -116,7 +116,7 @@
   U.manChinh = function () {
     manCu.apply(this, arguments);
     var m = document.querySelector(".mo-dau"), hs = CTP.hoSo();
-    if (m) m.appendChild(moi(daXong() ? U.tt("Chào bạn, nhà thám hiểm!", "Welcome back, explorer!") : U.tt("Chạm vào chị nhé!", "Tap me!"), function () { if (daXong()) U.angelaKet(); else U.angela(); }));
+    if (m) m.appendChild(moi(daXong() ? U.tt("Chào bạn, nhà thám hiểm!", "Welcome back, explorer!") : U.tt("Nhấn vào đoạn hội thoại này để chị hướng dẫn nhé", "Tap this speech bubble, and I'll show you how to play!"), function () { if (daXong()) U.angelaKet(); else U.angela(); }));
     if (daXong() && !hs.lit_tam_biet) U.angelaKet(); else if (!hs.lit_chao && !daXong()) thiep();
   };
 })();
