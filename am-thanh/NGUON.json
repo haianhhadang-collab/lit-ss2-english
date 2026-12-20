@@ -1,0 +1,502 @@
+[
+ {
+  "tep": "sfx/cham-1.ogg",
+  "loai": "sfx",
+  "tieu_de": "cham-1",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/cham-2.ogg",
+  "loai": "sfx",
+  "tieu_de": "cham-2",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/cham-3.ogg",
+  "loai": "sfx",
+  "tieu_de": "cham-3",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/dat-1.ogg",
+  "loai": "sfx",
+  "tieu_de": "dat-1",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/dat-2.ogg",
+  "loai": "sfx",
+  "tieu_de": "dat-2",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/dat-3.ogg",
+  "loai": "sfx",
+  "tieu_de": "dat-3",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/lat-1.ogg",
+  "loai": "sfx",
+  "tieu_de": "lat-1",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/lat-2.ogg",
+  "loai": "sfx",
+  "tieu_de": "lat-2",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/lat-3.ogg",
+  "loai": "sfx",
+  "tieu_de": "lat-3",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/mo-1.ogg",
+  "loai": "sfx",
+  "tieu_de": "mo-1",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/mo-2.ogg",
+  "loai": "sfx",
+  "tieu_de": "mo-2",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/nut-1.ogg",
+  "loai": "sfx",
+  "tieu_de": "nut-1",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/nut-2.ogg",
+  "loai": "sfx",
+  "tieu_de": "nut-2",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/nut-3.ogg",
+  "loai": "sfx",
+  "tieu_de": "nut-3",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/phep-dream.ogg",
+  "loai": "sfx",
+  "tieu_de": "phep-dream",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/phep-earth.ogg",
+  "loai": "sfx",
+  "tieu_de": "phep-earth",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/phep-fire.ogg",
+  "loai": "sfx",
+  "tieu_de": "phep-fire",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/phep-gravity.ogg",
+  "loai": "sfx",
+  "tieu_de": "phep-gravity",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/phep-ice.ogg",
+  "loai": "sfx",
+  "tieu_de": "phep-ice",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/phep-light.ogg",
+  "loai": "sfx",
+  "tieu_de": "phep-light",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/phep-magnet.ogg",
+  "loai": "sfx",
+  "tieu_de": "phep-magnet",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/phep-memory.ogg",
+  "loai": "sfx",
+  "tieu_de": "phep-memory",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/phep-orbit.ogg",
+  "loai": "sfx",
+  "tieu_de": "phep-orbit",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/phep-plant.ogg",
+  "loai": "sfx",
+  "tieu_de": "phep-plant",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/phep-signal.ogg",
+  "loai": "sfx",
+  "tieu_de": "phep-signal",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/phep-thunder.ogg",
+  "loai": "sfx",
+  "tieu_de": "phep-thunder",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/phep-time.ogg",
+  "loai": "sfx",
+  "tieu_de": "phep-time",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/phep-water.ogg",
+  "loai": "sfx",
+  "tieu_de": "phep-water",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/phep-wind.ogg",
+  "loai": "sfx",
+  "tieu_de": "phep-wind",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/trang-1.ogg",
+  "loai": "sfx",
+  "tieu_de": "trang-1",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/trang-2.ogg",
+  "loai": "sfx",
+  "tieu_de": "trang-2",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/trang-3.ogg",
+  "loai": "sfx",
+  "tieu_de": "trang-3",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/vat-ca-voi.ogg",
+  "loai": "sfx",
+  "tieu_de": "vat-ca-voi",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/vat-chuong.ogg",
+  "loai": "sfx",
+  "tieu_de": "vat-chuong",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/vat-coi.ogg",
+  "loai": "sfx",
+  "tieu_de": "vat-coi",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/vat-con-quay.ogg",
+  "loai": "sfx",
+  "tieu_de": "vat-con-quay",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/vat-da.ogg",
+  "loai": "sfx",
+  "tieu_de": "vat-da",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/vat-den.ogg",
+  "loai": "sfx",
+  "tieu_de": "vat-den",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/vat-dong-ho.ogg",
+  "loai": "sfx",
+  "tieu_de": "vat-dong-ho",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/vat-giay.ogg",
+  "loai": "sfx",
+  "tieu_de": "vat-giay",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/vat-hoa.ogg",
+  "loai": "sfx",
+  "tieu_de": "vat-hoa",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/vat-huy-hieu.ogg",
+  "loai": "sfx",
+  "tieu_de": "vat-huy-hieu",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/vat-kinh.ogg",
+  "loai": "sfx",
+  "tieu_de": "vat-kinh",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/vat-long-vu.ogg",
+  "loai": "sfx",
+  "tieu_de": "vat-long-vu",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/vat-nhac.ogg",
+  "loai": "sfx",
+  "tieu_de": "vat-nhac",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/vat-nuoc.ogg",
+  "loai": "sfx",
+  "tieu_de": "vat-nuoc",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/vat-so-bien.ogg",
+  "loai": "sfx",
+  "tieu_de": "vat-so-bien",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/vat-tim.ogg",
+  "loai": "sfx",
+  "tieu_de": "vat-tim",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/vat-vai.ogg",
+  "loai": "sfx",
+  "tieu_de": "vat-vai",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ },
+ {
+  "tep": "sfx/vat-viet.ogg",
+  "loai": "sfx",
+  "tieu_de": "vat-viet",
+  "tac_gia": "dựng trong dự án (cong-cu/hieu-ung.py)",
+  "giay_phep": "nguyên liệu CC0 (Kenney), GeneralUser GS License v2.0 (tiếng nhạc cụ), tự tổng hợp",
+  "url_tai": "",
+  "url_trang": "https://opengameart.org/users/kenney ; https://github.com/mrbumpy409/GeneralUser-GS",
+  "ghi_cong": ""
+ }
+]

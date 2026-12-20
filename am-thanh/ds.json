@@ -1,0 +1,106 @@
+{
+ "nen": {
+  "gio": "nen/gio.ogg",
+  "rung": "nen/rung.ogg",
+  "hang": "nen/hang.ogg",
+  "nuoc": "nen/nuoc.ogg",
+  "lua": "nen/lua.ogg",
+  "cho": "nen/cho.ogg",
+  "bien": "nen/bien.ogg",
+  "dem": "nen/dem.ogg",
+  "vu_tru": "nen/vu_tru.ogg"
+ },
+ "sfx": {
+  "phep_FIRE": "sfx/phep-fire.ogg",
+  "phep_WIND": "sfx/phep-wind.ogg",
+  "phep_WATER": "sfx/phep-water.ogg",
+  "phep_ICE": "sfx/phep-ice.ogg",
+  "phep_LIGHT": "sfx/phep-light.ogg",
+  "phep_THUNDER": "sfx/phep-thunder.ogg",
+  "phep_EARTH": "sfx/phep-earth.ogg",
+  "phep_PLANT": "sfx/phep-plant.ogg",
+  "phep_MAGNET": "sfx/phep-magnet.ogg",
+  "phep_MEMORY": "sfx/phep-memory.ogg",
+  "phep_DREAM": "sfx/phep-dream.ogg",
+  "phep_TIME": "sfx/phep-time.ogg",
+  "phep_GRAVITY": "sfx/phep-gravity.ogg",
+  "phep_SIGNAL": "sfx/phep-signal.ogg",
+  "phep_ORBIT": "sfx/phep-orbit.ogg",
+  "vat_LANTERN": "sfx/vat-den.ogg",
+  "vat_WHISTLE": "sfx/vat-coi.ogg",
+  "vat_C1_SUN_FILTER": "sfx/vat-kinh.ogg",
+  "vat_DIAMOND_TEAR": "sfx/vat-kinh.ogg",
+  "vat_LENS_GALILEO": "sfx/vat-kinh.ogg",
+  "vat_RING_SONG": "sfx/vat-kinh.ogg",
+  "vat_C5_SULFUR_CRYSTAL": "sfx/vat-kinh.ogg",
+  "vat_C5_PATROL_PIN": "sfx/vat-huy-hieu.ogg",
+  "vat_C8_EAGLE_BADGE": "sfx/vat-huy-hieu.ogg",
+  "vat_COMPASS_RED": "sfx/vat-dong-ho.ogg",
+  "vat_WATCH_BACK": "sfx/vat-dong-ho.ogg",
+  "vat_C6_LAP_COUNTER": "sfx/vat-dong-ho.ogg",
+  "vat_FEATHER_HERMES": "sfx/vat-long-vu.ogg",
+  "vat_C8_WHALE_SONG": "sfx/vat-ca-voi.ogg",
+  "vat_HEART_ICE": "sfx/vat-tim.ogg",
+  "vat_GOLD_RECORD": "sfx/vat-nhac.ogg",
+  "vat_C2_SONG_SHEET": "sfx/vat-nhac.ogg",
+  "vat_C7_SUNRISE_SONG": "sfx/vat-nhac.ogg",
+  "vat_PAPER_STAR": "sfx/vat-giay.ogg",
+  "vat_HOGUOM_TALE": "sfx/vat-giay.ogg",
+  "vat_C3_PAPER_STRIPS": "sfx/vat-giay.ogg",
+  "vat_C7_HERSCHEL_PAGE": "sfx/vat-giay.ogg",
+  "vat_C1_LETTERS": "sfx/vat-giay.ogg",
+  "vat_C1_DIPPER_LETTER": "sfx/vat-giay.ogg",
+  "vat_C4_RUBY_PHOTO": "sfx/vat-giay.ogg",
+  "vat_C10_NAME_STRIP": "sfx/vat-giay.ogg",
+  "vat_C2_FOAM_SHELL": "sfx/vat-so-bien.ogg",
+  "vat_C4_GREY_GRAIN": "sfx/vat-da.ogg",
+  "vat_C2_PUMICE_CHIP": "sfx/vat-da.ogg",
+  "vat_C4_RUST_STONE": "sfx/vat-da.ogg",
+  "vat_C9_FERRY_PEBBLE": "sfx/vat-da.ogg",
+  "vat_C4_PARACHUTE_SILK": "sfx/vat-vai.ogg",
+  "vat_C7_TILT_HAT": "sfx/vat-vai.ogg",
+  "vat_C10_BLANKET": "sfx/vat-vai.ogg",
+  "vat_C5_SPINNING_TOP": "sfx/vat-con-quay.ogg",
+  "vat_C6_TITAN_DROP": "sfx/vat-nuoc.ogg",
+  "vat_C8_SIGMA_PENCIL": "sfx/vat-viet.ogg",
+  "vat_C9_KERBEROS_BELL": "sfx/vat-chuong.ogg",
+  "vat_C9_HOPE_SPROUT": "sfx/vat-hoa.ogg",
+  "vat_C3_BANYAN_LEAF": "sfx/vat-hoa.ogg",
+  "cham": [
+   "sfx/cham-1.ogg",
+   "sfx/cham-2.ogg",
+   "sfx/cham-3.ogg"
+  ],
+  "nut": [
+   "sfx/nut-1.ogg",
+   "sfx/nut-2.ogg",
+   "sfx/nut-3.ogg"
+  ],
+  "lat": [
+   "sfx/lat-1.ogg",
+   "sfx/lat-2.ogg",
+   "sfx/lat-3.ogg"
+  ],
+  "dat": [
+   "sfx/dat-1.ogg",
+   "sfx/dat-2.ogg",
+   "sfx/dat-3.ogg"
+  ],
+  "trang": [
+   "sfx/trang-1.ogg",
+   "sfx/trang-2.ogg",
+   "sfx/trang-3.ogg"
+  ],
+  "mo": [
+   "sfx/mo-1.ogg",
+   "sfx/mo-2.ogg"
+  ]
+ },
+ "ghi_cong": [
+  "“Interface Sounds” Kenney (www.kenney.nl), CC0 1.0 (không bắt buộc ghi công)",
+  "“RPG Audio” Kenney (www.kenney.nl), CC0 1.0 (không bắt buộc ghi công)",
+  "“Sci-Fi Sounds” Kenney (www.kenney.nl), CC0 1.0 (không bắt buộc ghi công)",
+  "“Digital SFX Set” Kenney (www.kenney.nl), CC0 1.0 (không bắt buộc ghi công)",
+  "“GeneralUser GS” S. Christian Collins (schristiancollins.com), GeneralUser GS License v2.0"
+ ]
+}

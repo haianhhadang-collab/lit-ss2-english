@@ -1,0 +1,35 @@
+/* English & Adventures 2 · season2.css
+   Phần giao diện riêng của Season 2, nạp SAU css/style.css (engine dùng chung, đồng bộ từ Season 1).
+   Tệp này nằm trong danh sách "rieng" của tools/ghi-de.json nên lệnh đồng bộ engine không chép đè.
+   Theo ràng buộc engine: không dùng inset, aspect-ratio, :has(), gap trong flex. */
+
+/* ---------- Logo: biểu tượng vẽ (img/ui/logo-s2.png) + chữ dựng bằng CSS (chữ luôn đúng chính tả) ---------- */
+.logo.logo-s2 { top: 3%; }
+.logo-s2 .s2-bieu-tuong { display: block; width: 168px; height: 168px; margin: 0 auto -6px; pointer-events: none;
+  filter: drop-shadow(0 4px 10px rgba(10, 8, 30, .55)); -webkit-animation: s2-troi 6s ease-in-out infinite; animation: s2-troi 6s ease-in-out infinite; }
+@-webkit-keyframes s2-troi { 0%, 100% { -webkit-transform: translateY(0) rotate(-1.5deg); } 50% { -webkit-transform: translateY(-6px) rotate(1.5deg); } }
+@keyframes s2-troi { 0%, 100% { transform: translateY(0) rotate(-1.5deg); } 50% { transform: translateY(-6px) rotate(1.5deg); } }
+.tat-hu .logo-s2 .s2-bieu-tuong { -webkit-animation: none; animation: none; }
+.logo-s2 .s2-tren { display: block; font-size: 50px; font-weight: 700; line-height: 1.05; letter-spacing: 1px; color: #e9ecff;
+  text-shadow: 3px 3px 0 #1c1838, -3px 3px 0 #1c1838, 3px -3px 0 #1c1838, -3px -3px 0 #1c1838, 0 6px 0 #1c1838, 0 0 18px rgba(150,170,255,.45); }
+.logo-s2 .s2-so { display: inline-block; margin-left: 4px; font-size: 1.35em; color: #7fd3ff; vertical-align: -0.06em;
+  text-shadow: 3px 3px 0 #10305a, -3px 3px 0 #10305a, 3px -3px 0 #10305a, -3px -3px 0 #10305a, 0 6px 0 #10305a, 0 0 22px rgba(120,210,255,.75); }
+.logo-s2 .s2-duoi { display: block; margin-top: 6px; font-size: 64px; font-weight: 700; line-height: 1.05; letter-spacing: 1px; color: #ffc43a;
+  text-shadow: 3px 3px 0 #5a2f0c, -3px 3px 0 #5a2f0c, 3px -3px 0 #5a2f0c, -3px -3px 0 #5a2f0c, 0 8px 0 #5a2f0c, 0 0 22px rgba(255,190,60,.55); }
+.logo-s2 .chu-logo3 { margin-top: 12px; color: #dfe6ff; }
+
+/* Dòng ghi công "For B&B" ở góc dưới */
+.mo-dau .phien-ban .de-tang { font-style: italic; color: #ffe6b0; }
+
+@media (max-height: 640px) {
+  .logo-s2 .s2-bieu-tuong { width: 120px; height: 120px; margin-bottom: -4px; }
+  .logo-s2 .s2-tren { font-size: 40px; }
+  .logo-s2 .s2-duoi { font-size: 52px; }
+}
+@media (max-height: 520px) {
+  .logo.logo-s2 { top: 2%; }
+  .logo-s2 .s2-bieu-tuong { width: 76px; height: 76px; margin-bottom: -2px; }
+  .logo-s2 .s2-tren { font-size: 30px; }
+  .logo-s2 .s2-duoi { font-size: 40px; margin-top: 2px; }
+  .logo-s2 .chu-logo3 { font-size: 16px; margin-top: 6px; }
+}

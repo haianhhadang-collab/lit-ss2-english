@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#14122a">
+<title>English &amp; Adventures 2: The Dream's going on</title>
+<!-- Biểu tượng TẠM (tools/icon-tam.py), thay khi có biểu tượng thật: xem TAM-THOI.md -->
+<link rel="icon" type="image/png" sizes="32x32" href="img/icon/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icon/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon/icon-180.png">
+<link rel="stylesheet" href="dream-ui/css/dream-ui.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="dream-items/items.css">
+<!-- Giao diện riêng Season 2 (logo tạm…), nạp sau style.css của engine -->
+<link rel="stylesheet" href="css/season2.css">
+<link rel="stylesheet" href="css/s2-vu-tru.css">
+<link rel="stylesheet" href="css/angela.css">
+</head>
+<body>
+<div id="app"><div id="man"></div><div id="lop"></div></div>
+<!-- Cấu hình riêng Season 2 (tên, khóa lưu, logo): phải nạp TRƯỚC core.js -->
+<script src="js/cau-hinh.js"></script>
+<script>CTP.CAU_HINH.khoa_luu = "ecalit2."; CTP.CAU_HINH.phien_ban = "1.0.0";
+if (location.protocol === "file:") document.write('<script src="js/tep-ngoai-mang.js"><\/script>');</script>
+<!-- Engine dùng chung với Season 1 (tools/dong-bo-engine.js), thứ tự như index.html của Season 1 -->
+<script src="js/core.js"></script>
+<script src="js/dieukien.js"></script>
+<script src="js/logic.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/nhac-s2.js"></script>
+<script src="js/ve.js"></script>
+<script src="js/hieuung.js"></script>
+<script src="js/bieutuong.js"></script>
+<script src="dream-ui/js/icons.js"></script>
+<script src="dream-ui/js/spells.js"></script>
+<script src="js/giaodien.js"></script>
+<script src="dream-items/js/data.js"></script>
+<script src="dream-items/js/inventory.js"></script>
+<script src="js/vatpham-hinhanh.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/manhinh.js"></script>
+<script src="js/choi.js"></script>
+<script src="js/thuthach.js"></script>
+<script src="js/sochu.js"></script>
+<script src="js/emoji-cu.js"></script>
+<script src="js/main.js"></script>
+<script src="js/angela-loi.js"></script>
+<script src="js/angela.js"></script>
+<script src="js/maica.js"></script>
+</body>
+</html>
