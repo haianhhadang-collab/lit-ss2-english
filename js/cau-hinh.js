@@ -10,7 +10,7 @@ CTP.CAU_HINH = {
   ten: "English & Adventures 2: The Dream's going on",   // tên hiển thị, giữ đúng từng chữ
   ten_ngan: "English & Adventures 2",
   // Phụ đề dưới logo theo ngôn ngữ menu; chuỗi rỗng thì không hiện (tên tiếng Anh đã nằm trong logo)
-  phu_de: { vi: "Giấc Mơ Vẫn Tiếp Diễn", en: "" },
+  phu_de: { vi: "Vẫn còn đang mơ", en: "" },
   ghi_cong: "For B&B",                                    // dòng ghi công cuối màn chính
   phien_ban: "0.2.19",
   // Tiền tố khóa localStorage. Season 1 dùng "ctp."; Season 2 dùng "ctp2." nên hai game không đọc bản lưu của nhau,
