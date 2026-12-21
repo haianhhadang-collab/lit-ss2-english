@@ -85,7 +85,7 @@ CTP.ANGELA = {
 },
 {
 "en": "So that's the end of The Dream's Going On. Bong and Bich's dad made this game side by side with LIT Education, so that learning English could be an adventure.",
-"vi": "Vậy là hết Giấc Mơ Vẫn Tiếp Diễn. Bố của Bông và Bịch đồng hành cùng LIT Education làm ra game này, để học tiếng Anh cũng là đi phiêu lưu.",
+"vi": "Vậy là hết hành trình “Vẫn còn đang mơ”. Bố của Bông và Bịch đồng hành cùng LIT Education làm ra game này, để học tiếng Anh cũng là đi phiêu lưu.",
 "ma": "K2",
 "t": "gioi-thieu",
 "b": "bo",
