@@ -1,5 +1,5 @@
 // E/CA LIT · angela.js
-// Angela, người dẫn của Lit Education: cảnh mở đầu (lần đầu vào game, và khi bấm Hướng dẫn) và cảnh tạm biệt sau kết chương cuối.
+// Angela, người dẫn của LIT Education: cảnh mở đầu (lần đầu vào game, và khi bấm Hướng dẫn) và cảnh tạm biệt sau kết chương cuối.
 // Lời và mã giọng ở js/angela-loi.js (sinh từ nguon/angela.json). Tệp này chỉ bọc thêm quanh CTP.ui, không sửa mã game gốc.
 // Bản chung cho S1 Trung, S2 Anh, S2 Trung (chung/angela.js); phần riêng từng bản nằm ở CTP.ANGELA_CH.
 "use strict";
@@ -16,7 +16,7 @@
   function nv(tep) { return "<img class='lit-nv' src='img/nv/" + tep + ".png' alt=''>"; }
   function vat(ma, truyen) { var d = CTP.main.truyen(truyen || "truyen-1"); return "<i class='lit-vat'>" + (d && d.vat_pham[ma] ? CTP.hinhVat(d, ma) : "") + "</i>"; }
   var BANG = {
-    ten: function () { return "<div class='lit-hieu'><b>E/CA LIT</b><small>Lit Education</small></div>"; },
+    ten: function () { return "<div class='lit-hieu'><b>E/CA LIT</b><small>LIT Education</small></div>"; },
     lit: function () { return [["L", "Learning", "Học tập"], ["I", "Interest", "Yêu thích"], ["T", "Technology", "Công nghệ"]].map(function (x) { return "<div class='lit-chu'><i>" + x[0] + "</i><b>" + x[1] + "</b><small>" + x[2] + "</small></div>"; }).join(""); },
     nv: function () { return (CH.nv || [["na", "Bông", "Bong"], ["minh", "Bịch", "Bich"], ["leo", "Leo", "Leo"]]).map(function (x) { return o(nv(x[0]), U.tt(x[1], x[2])); }).join(""); },
     manh: function () { return "<div class='lit-manh'>" + (CH.manh || "FIRE").split("").map(function (c) { return "<i>" + c + "</i>"; }).join("") + "</div>"; },
@@ -56,11 +56,11 @@
       [].forEach.call(muc.children, function (b) { b.className = b.getAttribute("data-m") === x.m ? "dang" : ""; });
       bang.innerHTML = "<div class='lit-vua'>" + (BANG[x.b] ? BANG[x.b]() : "") + "</div>"; var vua = bang.firstChild;
       if (x.b === "bame") {
-        var a = el("a", "nut xanh-duong lit-web", esc(U.tt("Dành cho ba mẹ: tìm hiểu Lit Education", "For parents: about Lit Education")));
+        var a = el("a", "nut xanh-duong lit-web", esc(U.tt("Dành cho ba mẹ: tìm hiểu LIT Education", "For parents: about LIT Education")));
         a.href = WEB_LIT; a.target = "_blank"; a.rel = "noopener"; vua.appendChild(a);
       }
       hop.innerHTML = "";
-      hop.appendChild(el("div", "lit-ten", "Angela <small>Lit Education</small>"));
+      hop.appendChild(el("div", "lit-ten", "Angela <small>LIT Education</small>"));
       if (th !== "vi") hop.appendChild(el("div", "lit-en", ngoai(x)));
       if (th !== "en") hop.appendChild(el("div", "lit-vi" + (th === "vi" ? " to" : ""), esc(x.vi)));
       var n = el("div", "lit-nut");

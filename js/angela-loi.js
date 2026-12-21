@@ -3,8 +3,8 @@ CTP.ANGELA_CH = {"cuoi": "s2-10", "muc": ["lit", "truyen", "choi"], "manh": "STA
 CTP.ANGELA = {
 "mo": [
 {
-"en": "Hello, everyone! It's Angela again, from Lit Education. If you've played the first part, how lovely to see you! And if you're new, I'm very glad to meet you.",
-"vi": "Chào các bạn nhỏ! Lại là chị Angela của Lit Education đây. Ai đã chơi phần một thì mình gặp lại nhau rồi. Ai mới tới thì chị rất vui được làm quen!",
+"en": "Hello, everyone! It's Angela again, from LIT Education. If you've played the first part, how lovely to see you! And if you're new, I'm very glad to meet you.",
+"vi": "Chào các bạn nhỏ! Lại là chị Angela của LIT Education đây. Ai đã chơi phần một thì mình gặp lại nhau rồi. Ai mới tới thì chị rất vui được làm quen!",
 "ma": "M1",
 "t": "chao",
 "m": "lit",
@@ -63,8 +63,8 @@ CTP.ANGELA = {
 "h": "57ebb0"
 },
 {
-"en": "Bong and Bich's dad made this game, side by side with Lit Education. Now, hold on tight. First stop, Mercury!",
-"vi": "Game này do Bố của Bông và Bịch đồng hành cùng Lit Education làm ra. Giờ thì ngồi cho vững nha, mình bay tới Sao Thủy trước!",
+"en": "Bong and Bich's dad made this game, side by side with LIT Education. Now, hold on tight. First stop, Mercury!",
+"vi": "Game này do Bố của Bông và Bịch đồng hành cùng LIT Education làm ra. Giờ thì ngồi cho vững nha, mình bay tới Sao Thủy trước!",
 "ma": "M7",
 "t": "chao",
 "m": "choi",
@@ -84,8 +84,8 @@ CTP.ANGELA = {
 "h": "25fc6e"
 },
 {
-"en": "So that's the end of The Dream's Going On. Bong and Bich's dad made this game side by side with Lit Education, so that learning English could be an adventure.",
-"vi": "Vậy là hết Giấc Mơ Vẫn Tiếp Diễn. Bố của Bông và Bịch đồng hành cùng Lit Education làm ra game này, để học tiếng Anh cũng là đi phiêu lưu.",
+"en": "So that's the end of The Dream's Going On. Bong and Bich's dad made this game side by side with LIT Education, so that learning English could be an adventure.",
+"vi": "Vậy là hết Giấc Mơ Vẫn Tiếp Diễn. Bố của Bông và Bịch đồng hành cùng LIT Education làm ra game này, để học tiếng Anh cũng là đi phiêu lưu.",
 "ma": "K2",
 "t": "gioi-thieu",
 "b": "bo",
@@ -93,8 +93,8 @@ CTP.ANGELA = {
 "h": "5ef696"
 },
 {
-"en": "Would your mum or dad like to know more about Lit Education? There's a page just for them.",
-"vi": "Ba mẹ các bạn có muốn biết thêm về Lit Education không? Có một trang dành riêng cho ba mẹ đây.",
+"en": "Would your mum or dad like to know more about LIT Education? There's a page just for them.",
+"vi": "Ba mẹ các bạn có muốn biết thêm về LIT Education không? Có một trang dành riêng cho ba mẹ đây.",
 "ma": "K3",
 "t": "may-tinh",
 "b": "bame",
